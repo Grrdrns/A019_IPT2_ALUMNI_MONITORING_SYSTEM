@@ -1,0 +1,156 @@
+.address-autocomplete-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.address-autocomplete-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.address-autocomplete-input:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.1);
+}
+
+.address-autocomplete-input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.address-autocomplete-input::placeholder {
+  color: #999;
+}
+
+.address-autocomplete-loading {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 4px;
+  color: #666;
+  font-size: 12px;
+  z-index: 1000;
+}
+
+.address-autocomplete-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  padding: 0;
+  list-style: none;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 10000;
+}
+
+.address-suggestion-item {
+  padding: 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.address-suggestion-item:last-child {
+  border-bottom: none;
+}
+
+.address-suggestion-item:hover,
+.address-suggestion-item.selected {
+  background-color: #f5f5f5;
+}
+
+.address-suggestion-text {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.address-suggestion-details {
+  font-size: 12px;
+  color: #666;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.address-suggestion-details span {
+  padding: 2px 6px;
+  background-color: #f0f0f0;
+  border-radius: 3px;
+}
+
+.address-autocomplete-attribution {
+  margin-top: 4px;
+  text-align: right;
+}
+
+.address-autocomplete-attribution small {
+  font-size: 10px;
+  color: #999;
+}
+
+.address-autocomplete-attribution a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+.address-autocomplete-attribution a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .address-autocomplete-input {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+
+  .address-autocomplete-suggestions {
+    max-height: 200px;
+  }
+
+  .address-suggestion-item {
+    padding: 10px;
+  }
+
+  .address-suggestion-text {
+    font-size: 13px;
+  }
+
+  .address-suggestion-details {
+    font-size: 11px;
+  }
+}
+
+/* Scrollbar styling for suggestions */
+.address-autocomplete-suggestions::-webkit-scrollbar {
+  width: 8px;
+}
+
+.address-autocomplete-suggestions::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.address-autocomplete-suggestions::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.address-autocomplete-suggestions::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

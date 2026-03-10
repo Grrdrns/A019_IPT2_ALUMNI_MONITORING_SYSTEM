@@ -1,0 +1,119 @@
+.not-found-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.not-found-content {
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  padding: 60px 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+}
+
+.not-found-title {
+  font-size: 120px;
+  font-weight: 700;
+  margin: 0;
+  color: #667eea;
+  line-height: 1;
+}
+
+.not-found-subtitle {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 20px 0 10px;
+  color: #2d3748;
+}
+
+.not-found-message {
+  font-size: 18px;
+  color: #718096;
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+.not-found-path {
+  margin: 30px 0;
+  padding: 15px;
+  background: #f7fafc;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.not-found-path code {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: #4a5568;
+  word-break: break-all;
+}
+
+.not-found-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.not-found-actions .primary-button,
+.not-found-actions .secondary-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.not-found-actions .primary-button {
+  background: #667eea;
+  color: white;
+}
+
+.not-found-actions .primary-button:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.not-found-actions .secondary-button {
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.not-found-actions .secondary-button:hover {
+  background: #cbd5e0;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .not-found-content {
+    padding: 40px 20px;
+  }
+
+  .not-found-title {
+    font-size: 80px;
+  }
+
+  .not-found-subtitle {
+    font-size: 24px;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+  }
+
+  .not-found-actions .primary-button,
+  .not-found-actions .secondary-button {
+    width: 100%;
+  }
+}
+

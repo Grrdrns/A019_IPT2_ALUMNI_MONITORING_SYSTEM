@@ -1,0 +1,35 @@
+{
+  "name": "alumni-monitoring-backend",
+  "version": "1.0.0",
+  "description": "Backend for BUKSU Alumni Monitoring System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "dev:clean": "node -e \"require('child_process').exec('netstat -ano | findstr :5000', (e,o)=>{if(o){const pids=o.match(/\\s+(\\d+)\\s*$/gm);if(pids){[...new Set(pids.map(p=>p.trim()))].forEach(pid=>{require('child_process').exec(`taskkill /PID ${pid} /F`,()=>{})})}}require('child_process').spawn('npm',['run','dev'],{stdio:'inherit',shell:true})})\"",
+    "seed:aru": "node scripts/seedARU.js",
+    "seed:courses": "node scripts/seedCourses.js"
+  },
+  "dependencies": {
+    "@google-analytics/data": "^5.2.1",
+    "accesscontrol": "^2.2.1",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "google-auth-library": "^10.4.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.5.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.10",
+    "pdfkit": "^0.17.2",
+    "pdfmake": "^0.2.20",
+    "socket.io": "^4.8.1",
+    "axios": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

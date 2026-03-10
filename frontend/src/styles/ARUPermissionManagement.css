@@ -1,0 +1,209 @@
+.permission-management-container {
+  padding: 12px;
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.page-header {
+  margin-bottom: 16px;
+}
+
+.page-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+/* Role Selector */
+.role-selector {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--color-border-light);
+  padding-bottom: 8px;
+}
+
+.role-tab {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.role-tab:hover {
+  color: var(--color-info);
+  background: var(--color-info-light);
+  border-radius: var(--border-radius-md) var(--border-radius-md) 0 0;
+}
+
+.role-tab.active {
+  color: var(--color-info);
+  border-bottom-color: var(--color-info);
+  font-weight: 600;
+}
+
+/* Loading State */
+.loading, .error-message {
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.error-message {
+  color: var(--color-error);
+}
+
+/* Permissions Content */
+.permissions-content {
+  background: var(--color-bg-primary);
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.permissions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.permissions-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+/* Resource Group */
+.resource-group {
+  border: 1px solid var(--color-border-light);
+  border-radius: 6px;
+  padding: 6px;
+  background: var(--color-bg-secondary);
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.resource-header {
+  margin-bottom: 3px;
+  padding-bottom: 3px;
+}
+
+.resource-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--color-text-primary);
+}
+
+.resource-checkbox input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+  accent-color: var(--color-info);
+  flex-shrink: 0;
+}
+
+.resource-name-bold {
+  user-select: none;
+  font-weight: 600;
+}
+
+/* Resource Items (sub-items) - Hierarchical structure */
+.resource-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-left: 12px;
+  padding-left: 2px;
+}
+
+.resource-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  padding: 0;
+}
+
+.resource-item input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+  accent-color: var(--color-info);
+}
+
+.resource-item span {
+  user-select: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+  .permissions-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1200px) {
+  .permissions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .permissions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .permission-management-container {
+    padding: 12px;
+  }
+
+  .role-selector {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .role-tab {
+    width: 100%;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border-light);
+    border-radius: 6px;
+  }
+
+  .role-tab.active {
+    border-bottom-color: var(--color-info);
+    background: var(--color-info-light);
+  }
+
+  .permissions-content {
+    padding: 12px;
+  }
+
+  .resource-items {
+    margin-left: 16px;
+  }
+}
